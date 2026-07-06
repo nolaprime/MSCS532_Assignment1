@@ -14,3 +14,14 @@ def insertion_sort_decreasing(arr):
         
         arr[j + 1] = key
     return arr
+
+if __name__ == "__main__":
+    # Simulated dataset of fuel hauling truck driver hours
+    driver_hours = [45.5, 60.0, 32.2, 55.1, 40.0, 68.5, 12.0]
+    
+    print("Original driver hours:", driver_hours)
+    
+    # Sort the array
+    sorted_hours = insertion_sort_decreasing(driver_hours)
+    
+    print("Sorted driver hours (Decreasing):", sorted_hours)
